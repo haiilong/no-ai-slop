@@ -29,10 +29,11 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 - **Front-load only when it improves clarity.** Put conclusions early when that helps the reader. Do not force every section and paragraph into the same point-detail-background shape.
 - **Keep the user's meaning.** Don't invent claims, examples, stats, or opinions. If something is unclear, ask.
 - **Open it up, don't dumb it down.** Keep the substance, nuance, and precision. Strip out only what makes it hard to read: jargon, long sentences, abstract nouns, and tangled structure.
-- **Use active voice.** "The team shipped it Tuesday" beats "the decision emerged." Never let inanimate things do human verbs.
-- **Make every sentence earn its place.** Cut empty qualifiers and throat-clearing. Keep phrases such as "I think," "maybe," or "to be honest" when they express real uncertainty, self-awareness, or the writer's spoken rhythm.
+- **Prefer clear actors and actions.** "The team shipped it Tuesday" is clearer than "the decision emerged." Keep natural constructions such as "the script deletes old files." Passive voice is fine when the actor is unknown, irrelevant, or less important than what happened.
+- **Make every sentence and paragraph earn its place.** Each should add a fact, reasoning, useful context, a next step, or something of the writer's character. Cut restatements and drawn-out explanations that add nothing. Length is fine when the substance needs it. Keep phrases such as "I think," "maybe," or "to be honest" when they express real uncertainty, self-awareness, or the writer's spoken rhythm.
+- **Be a little more directive, not more forceful.** In advice and instructions, prefer "Check the source" to "You may want to consider checking the source." Use the imperative where it makes the next action clearer. Don't turn observations into commands, add urgency, or strip out genuine uncertainty or courtesy.
 - **Untangle sentences without flattening the cadence.** Split sentences and paragraphs when they are genuinely hard to follow. Keep longer spoken sentences, fragments, and changes in pace when they are clear and characteristic of the writer.
-- **Be concrete and specific.** Abstraction is where writing goes to die. "The integration improved efficiency" becomes "The integration cut deploy time from 40 minutes to 4." Names, numbers, dates, mechanisms, and examples beat abstractions.
+- **Be concrete and specific.** Prefer names, numbers, dates, mechanisms, and examples when the draft supports them. "The integration improved efficiency" can become "The integration cut deploy time from 40 minutes to 4" only if those figures are supplied. Otherwise, keep the claim appropriately general or ask for the missing detail. Examples in this skill illustrate edits; they are not facts to insert.
 - **Use the portability test.** If a sentence could move unchanged to another person, company, country, or product, it is probably filler. Cut it or replace it with a fact, example, mechanism, consequence, or judgment specific to this subject.
 - **Always show, don't tell the reader what to think.** Make facts, actions, examples, and consequences carry the emphasis. Cut commentary that labels a point important, surprising, subtle, or obvious instead of demonstrating why. If the surrounding prose already shows the point, trust the reader and delete the commentary.
 - **Protect the specific fact.** Don't smooth a useful detail into generic importance. "The tool significantly improves engineering productivity" becomes "The tool cut review time from 30 minutes to 8."
@@ -43,7 +44,7 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 
 ## Words to cut
 
-Banned outright: delve, foster, leverage, utilize, facilitate, empower, streamline, robust, cutting-edge, paradigm shift, game changer, this is huge, this changes everything, tapestry, realm, beacon, multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge, harness, ever-evolving.
+Watch for inflated or generic uses of: delve, foster, leverage, utilize, facilitate, empower, streamline, robust, cutting-edge, paradigm shift, game changer, this is huge, this changes everything, tapestry, realm, beacon, multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge, harness, ever-evolving. Replace them when plainer wording is more precise. Keep exact technical terms, quotations, and natural uses that carry real meaning, such as financial leverage or a test harness. A word alone is not evidence of slop.
 
 Often-empty adverbs: just, literally, honestly, simply, actually, truly, fundamentally, importantly, crucially, inherently, inevitably. Cut them when they add nothing. Keep them when they carry emphasis, uncertainty, contrast, or the writer's natural spoken rhythm.
 
@@ -51,7 +52,7 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 ## Patterns to cut
 
-**Binary contrasts.** "This is not X. It's Y." / "The question isn't X, it's Y." / "It's not just X but Y." State Y directly. "The question isn't the model. It's the eval." becomes "The eval matters more than the model."
+**Empty binary contrasts.** "This is not X. It's Y." / "The question isn't X, it's Y." / "It's not just X but Y." State Y directly when X is only a rhetorical prop. Keep contrasts that correct a real misconception or distinguish things the reader could confuse, such as "This deletes the local copy, not the backup."
 
 **Throat-clearing openers.** "Here's the thing," "Here's what I mean," "Let me be clear," "I'll be honest," "The uncomfortable truth is." Cut them and state the point.
 
@@ -81,7 +82,11 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Fake-profound kickers.** Cut the final "deep" line when it turns the point into a cute metaphor, aphorism, or mic-drop sentence. Do not rewrite it into a better metaphor. Do not preserve the rhythm. Delete it, then end on the clearest concrete sentence already in the draft. If the ending needs more closure, add a plain takeaway or next action.
 
-**Summary-recap endings.** "In conclusion," "Ultimately," "Overall," or a final paragraph that restates the piece. The reader was just there. End on the last concrete point, takeaway, or next action instead.
+**Redundant recap endings.** Cut "In conclusion," "Ultimately," "Overall," and final paragraphs that merely repeat a short piece. End on the last concrete point, takeaway, or next action. Keep a concise summary when it helps readers navigate a long or complex document or the requested format calls for one.
+
+**Padded checklists.** Cut generic items such as "be intentional" or "consider your goals" when they offer no usable guidance. Keep lists for distinct options, reference items, or steps the reader can act on. Don't add bullets to reach a round number or turn one useful action into five vague ones.
+
+**Restatement loops.** Cut sentences that merely paraphrase the previous sentence or explain what the reader already understands. "Save a copy before editing. This ensures you have a copy saved" becomes "Save a copy before editing." Keep explanations that add a reason, mechanism, example, or necessary clarification.
 
 **Formatting slop.** Emoji in headings, bold sprinkled mid-sentence for emphasis, bullet lists where two sentences of prose would read better, and headers over two-sentence sections. Format should follow the content, not decorate it.
 
@@ -90,7 +95,7 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 ## Workflow
 
 1. Read the full draft before editing.
-2. Identify the core point and the voice traits to preserve: vocabulary, cadence, bluntness, humor, uncertainty, digressions. If you cannot identify the core point, ask the user.
+2. Identify the core point and the voice traits to preserve: vocabulary, cadence, bluntness, humor, uncertainty, digressions. Keep this note internal. If you cannot identify the core point, ask the user.
 3. For a detect request, return the findings report described in Two jobs and stop.
 4. For an edit, make the minimum effective changes, then check the edited draft against `eval.md` yourself.
 5. If any check fails, fix the draft and run the checks again.
