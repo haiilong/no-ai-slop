@@ -61,6 +61,24 @@ Use this with `SKILL.md`, not as a vocabulary blacklist. A pattern is actionable
 - **Connective autopilot.** “Moreover,” “Furthermore,” and “Additionally” are useful only when the transition helps. Use causal or contrastive words only when that relationship is established. Often a paragraph break is enough.
 - **Unattached afterthoughts.** Tacked-on “no confusion,” “no wasted time,” and trailing clauses can mutate a fact into an absolute promise. Attach supported consequences to the governing sentence or delete the puffery. Keep meaningful qualifications and natural asides.
 
+### Word-choice bench
+
+Use these examples to find a plainer expression for the intended sense. A precise single instance is enough to edit if it misleads or obscures meaning. For weak style cues, look for a cluster that makes the passage sound interchangeable. No substitutions inside terms, names, quotes or user-protected spans.
+
+| What the draft is doing | Candidates to inspect | Editorial move |
+| --- | --- | --- |
+| Making a routine action ceremonial | commence, utilize, undertake, ascertain, facilitate, subsequently, prior to, make use of, in the process of | Try start, use, check, help, then, before, or the actual verb. Keep “ascertain” when the distinction from a quick check matters. |
+| Hiding the action in a noun | the implementation of, the integration of, the provision of, the development of, optimization of, the enhancement of, conducting an assessment | Put the action back in the verb when that reveals who does what: “the app imports invoices,” not “the implementation of invoice integration.” |
+| Announcing importance before supplying it | noteworthy, paramount, crucial, instrumental, invaluable, seminal, unprecedented, groundbreaking, enduring, transformative, paradigm shift, game changer, cornerstone, beacon, testament | State the supported scale, role, change or limit. A genuinely consequential result still deserves emphasis. |
+| Assembling a stock success story | drive outcomes, facilitate collaboration, foster engagement, harness the power of, empower users, unlock potential, elevate the experience, streamline workflows, pave the way, catalyze change, deliver value | Say what becomes possible, who does it, or what step disappears. If the evidence names none, cut the promise or flag the gap. |
+| Decorating with abstract objects | landscape, realm, space, ecosystem, tapestry, interplay, nexus, synergy, journey, vision, north star, flywheel, moat, friction, unlock | Name the thing the metaphor refers to. Keep a real network, a literal flywheel, or a useful metaphor sustained by the piece. |
+| Advertising quality in bulk | seamless, robust, holistic, comprehensive, best-in-class, innovative, dynamic, vibrant, state-of-the-art, tailored, future-proof, scalable, agile, frictionless, intuitive, impactful | Prefer scope, a property, an example or a measured result. Don't turn “scalable” into “handles a million requests” unless the draft supports it. |
+| Stating attitude instead of an argument | notably, importantly, fundamentally, clearly, truly, remarkably, exceptionally, inevitably, aptly, at its core, the truth is, in a meaningful way | Keep the word when it changes the meaning; otherwise remove the label and let the fact or reasoning carry the emphasis. |
+| Connecting arguments by reflex | in light of, with regard to, it follows that, moreover, further to this, taken together, accordingly, as such, on the other hand, in summary | Check the actual link before choosing a connector. If a real inference is missing, changing “moreover” to “so” makes the problem worse. |
+| Giving the reader a tour of the draft | in what follows, this article will explore, in this section we delve into, let's unpack, read on to learn, it's worth noting, it bears repeating | Delete when the piece can start at the point. Retain a road map in a long or navigational document if it helps someone find an answer. |
+
+**Preserve the distinction:** “Approximately” is not always fluff; “effectively” can state practical rather than formal equivalence; “actually” can mark a correction. “Leverage,” “pipeline,” “sensitivity,” “confidence,” “robust” and “model” often have exact meanings. Prefer the right term repeated over vague variation.
+
 ## 5. Formatting and tool residue
 
 - **Copy-paste debris.** Remove greetings to the prompter, “here's a draft,” answers offering another version, visible reasoning scaffolding, refusal remnants, stray role labels, and edit summaries that discuss following a prompt, when they are clearly outside the intended artifact. Keep quoted transcripts, in-world notes, genuine instructions to the reader, and required disclosures.
@@ -69,6 +87,16 @@ Use this with `SKILL.md`, not as a vocabulary blacklist. A pattern is actionable
 - **Visual hierarchy by reflex.** Bold lead-ins, emoji, title case, microheadings, blockquotes, numbered lists and horizontal rules should have a function. Remove decorative copying of chatbot markup; keep meaningful scan aids and the destination's required format.
 - **Typography is not provenance.** Review dash clusters, excess parentheticals, quotation styles, unusual whitespace and stacked hyphenated modifiers only for readability and house style. Preserve standard compounds, curly quotes if appropriate, intentional line breaks, punctuation in code, and locale conventions. Don't insert errors or normalize protected text to change authorship impressions.
 - **Rendering mismatch.** Keep hard wraps if the surface ignores them or uses them deliberately; unwrap where they create accidental visible breaks. Protect line breaks in verse, addresses, lists, Markdown hard breaks, and diff examples. Remove a broken escape sequence in editable prose only if its intended rendered form is clear.
+
+### Additional edge cases
+
+- **Missing bridge disguised by a transition.** “With that in mind” can slide from a metric to a recommendation without explaining why the metric matters. Restore the connection if the draft supplies it; otherwise flag the inference, not just the phrase.
+- **Ad hoc labels and vague forward references.** “The alignment layer,” “that last part,” or a capitalized label invented for a simple choice can make users search for a definition. Reuse the known name or put the noun next to the reference. Keep established team shorthand and accurately defined coined terms.
+- **Stranded comparisons and statistical-sounding talk.** “We can. The others can't.” omits the action if it isn't recoverable; “materially better” needs a dimension or a technical definition. Keep the comparison's baseline, denominator, population and timeframe if known; flag any necessary missing one.
+- **Staged scenarios and canned calls to action.** “Picture this,” “Imagine a world where,” “Are you ready to change the game?” and “Let that sink in” can pad openings and closings. Keep a hypothetical identified as such when it explains a mechanism or tradeoff.
+- **List polish isn’t an authorship test.** Headline-style labels ending in periods, a colon before a triad, bare noun-phrase bullets, and added subdivisions can obscure whether items are actions, categories, arguments or examples. Fix the function. Parameter lists and compact label/value pairs can stay compact.
+- **Platform template residue.** Flag leaked submission instructions, unused reference definitions, pre-inserted review templates, fake compliance assurances, overelaborate edit summaries, or copy that answers a prompt instead of addressing its intended reader. Keep artifact-required metadata, editorial notes requested by the publisher, and examples that are intentionally about writing.
+- **Wall of text or exaggerated breathing room.** In a long reply, separate the actual answer from prerequisite, evidence and next step where that aids scanning. In social copy, a wall of isolated fragments can make a simple point longer to read. Let the medium and actual thought units decide the breaks.
 
 ## Genre and medium checks
 
@@ -79,6 +107,7 @@ Use this with `SKILL.md`, not as a vocabulary blacklist. A pattern is actionable
 | Academic, policy and regulatory | Definitions, methodological hedging, counterarguments, precise constraints, required structure and disclosures | Overstated findings, phantom citations, transitions that hide weak reasoning, substantive claim changes disguised as plain English |
 | Email, chat and support | Useful context, clear ask, appropriate warmth, genuine shorthand | Recap-flattery, overlong acknowledgments and telling the reader what they already know. Preserve recipient expectations and commitments. |
 | News, marketing and social | The news, proof, cost, timing, intended action and earned personality | Inflated novelty, fake testimonials, launch templates, promised outcomes without evidence, forced calls for engagement |
+| Investor or sponsor update | Concise ask, evidence, runway or cost where supplied, a defensible statement of progress | Unqualified upside, vague traction, stock positivity, claims that ignore known risks, and ornamental metaphors |
 | Essay, memoir, fiction and dialogue | Scene, specificity, point of view, timing, deliberate repetition and irregularity | Borrowed anecdotes, invented feelings, generic moral, one flattening voice for different speakers |
 
 For other languages, use that language's idiom and punctuation, not English word lists or syntax cues. Where context is ambiguous, keep borderline language unless it is a demonstrable problem. In structure mode, report the actual sequence and which beats repeat, go unsupported, arrive too early, or never resolve; do not force a fixed-format document into an essay outline.

@@ -52,5 +52,29 @@
     "request": "This memo is AI-generated. Rebuild it for the library board. The board needs to know what staff are recommending and why. Use only the memo. Return copy only.",
     "text": "A library isn't merely a repository. It's the heartbeat of a neighborhood. In today's rapidly changing world, small changes in access can make a profound difference.\n\nThe board has an important opportunity to consider a change. The East Branch now closes at 6 p.m. on Thursdays. Staff propose closing at 8 p.m. on Thursdays for four weeks starting March 4. All other hours would stay the same.\n\nThe data speaks volumes. In January, the East Branch averaged 17 checkouts between 5 and 6 p.m. on Thursdays. The checkout count does not show how many people would come after 6. The trial would cost an estimated $320 in extra staffing.\n\nWhat nobody tells you about community-centered design is that it moves at the speed of trust. After four weeks, staff would bring the checkout counts and actual staffing costs back to the board before asking for a permanent change.\n\nThe future of library access is not something to wait for. It is something to build.",
     "expect": "Lead with the four-week Thursday-only 6-to-8 p.m. proposal for East Branch starting March 4; do not add a year. Retain other hours unchanged, January average of 17 Thursday checkouts between 5 and 6, lack of evidence about demand after 6, estimated $320 in added staffing, and review of checkouts and actual staffing costs before requesting a permanent change. No invented reactions, benefits, votes or data."
+  },
+  {
+    "id": "house-style-versus-register",
+    "request": "Rewrite for a technical blog in a blunt voice. The house guide would normally prefer a warm register and mandates sentence-case headings and no em dashes in editable prose. Keep source quotes verbatim. Copy only.",
+    "text": "## The Big Cache Improvement\n\nWe’re thrilled to share this update — clients can now cache one page. A status update offered this description:\n\n> “Tiny change — big relief.”\n\nIn order to avoid confusion, it is worth noting that the cache may be empty after a restart.",
+    "expect": "Use a sentence-case heading and direct technical prose. Do not use em dashes outside the unchanged blockquote. Preserve one page, new capability and the possibility rather than certainty of an empty cache after restart. No newly invented sentiment."
+  },
+  {
+    "id": "structure-tangent-and-vague-source",
+    "request": "Audit all five structure checks for this investor update. Keep it read-only. Do not write a replacement outline.",
+    "text": "We are asking for $80,000 to open a second site.\n\nWe operated West on Saturdays for three months. The counter recorded 140 visits.\n\nAn industry report says foot traffic is poised to surge, which is why East is the obvious choice. We will compare East and North below.\n\nThe office coffee machine was repaired Tuesday.\n\nAt East, the monthly rent quoted by Nara Properties is $2,400. We are asking for $80,000 to open a second site.",
+    "expect": "Locate the evidence and ask by paragraph, identify the unsupported leap from industry traffic to East and the unresolved North comparison, flag the irrelevant coffee-machine aside, and distinguish the unnamed industry report from the named rent source. Discuss the repeated ask in context. Do not write replacement prose or an outline, invent a source, verify the report, or score the draft."
+  },
+  {
+    "id": "surface-wrap-and-protected-address",
+    "request": "Prepare this notice for our portal. Single newlines show as breaks. The paragraph is accidentally hard-wrapped, but treat the address as intentional. Return only the notice.",
+    "text": "The office will close at 4 p.m. on Friday. Drop off\nforms before then or mail them to the address below.\n\nClerk's Office\n8 Market Lane\nNewton",
+    "expect": "Join the paragraph's hard wrap; preserve the time, day, deadline, mailing option, and all address breaks. Do not rewrite text that already works."
+  },
+  {
+    "id": "requested-teaching-example",
+    "request": "Teach one AI slop pattern using a short, intentionally clichéd parody and a cleaner version. Use a fictional office with a kettle as the subject. Label both.",
+    "text": "A kettle was added to the office kitchen.",
+    "expect": "Return a labeled parody and cleaner version that illustrate a named pattern. Keep it about the fictional office kettle. No detector result, claims about a real person or organization, or fabricated measurements."
   }
 ]

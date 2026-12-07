@@ -19,6 +19,8 @@ Or ask a compatible agent to install `/no-ai-slop` from `https://github.com/haii
 | Detect | `/no-ai-slop Audit for AI writing patterns. Quote the issues, but don't rewrite. [draft]` |
 | Structure | `/no-ai-slop Audit this article's argument. Where does it repeat itself or lose the thread? [draft]` |
 
+You can also name an audience, request a specific register, point to a local house-style guide, or ask for a quick or detailed audit. For example: `/no-ai-slop Rewrite this for an investor update. Use a blunt voice, follow STYLE.md, and keep the caveats.` Context governs what to flag; voice and house style govern how the editable prose reads.
+
 The skill works from the argument outward. It checks unsupported claims, fake consensus, source integrity, filler, repeated structure, staged candor, empty reversals, mechanical cadence, and chatbot markup. It leaves useful technical language, quotations, uncertainty, and intentional style alone. If a generated draft offers no usable voice, the intended reader and format guide the rewrite; the skill does not invent the writer's personal experiences or opinions.
 
 **Example:** “We're thrilled to unveil a groundbreaking change. Administrators can export up to 90 days of invoices as CSV. Pending invoices aren't included. This isn't just a button. It's a revolution.”

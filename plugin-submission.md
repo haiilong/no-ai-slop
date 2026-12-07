@@ -28,4 +28,4 @@ No AI Slop edits human, AI-generated, and mixed drafts. It preserves supported c
 
 ## Release notes
 
-Version 2.0.0 adds a pattern field guide, evidence-first rewrites without a voice sample, scoped file edits, and structure audits. The skill checks the final draft against its source and does not use or claim to pass authorship detectors. It needs no external server or authentication.
+Version 2.1.0 expands the word-choice and edge-case guide, adds explicit voice and house-style controls, and deepens read-only structure audits. The skill compares edits against their source without scoring authorship. It needs no external server or authentication.
