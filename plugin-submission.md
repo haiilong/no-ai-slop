@@ -2,14 +2,13 @@
 
 ## Positioning
 
-No AI Slop removes 20+ patterns that make AI-assisted writing sound generic without flattening the writer's voice.
-
-Peter uses it during the middle 50% of his writing process to improve spelling, grammar, and clarity. He writes the first draft himself and does the final line-by-line pass himself.
+No AI Slop edits human, AI-generated, and mixed drafts. It preserves supported claims and caveats, adapts to the intended reader, and does not need a personal voice sample.
 
 ## Starter prompts
 
-1. @No AI Slop (text)
-2. @No AI Slop is this slop? (text)
+1. @No AI Slop Rewrite this AI-generated draft without adding facts.
+2. @No AI Slop Audit this draft for AI writing patterns. Don't rewrite it.
+3. @No AI Slop Audit the structure and tell me where the argument stalls.
 
 ## Positive test cases
 
@@ -18,6 +17,8 @@ Peter uses it during the middle 50% of his writing process to improve spelling, 
 3. Edit a personal essay with humor and digressions. Remove only the real slop and keep the personality.
 4. Edit a product update containing concrete numbers. Preserve every supported fact and make the verbs more direct.
 5. Edit a long spoken draft. Untangle genuinely confusing sentences while keeping its natural cadence.
+6. Rebuild a heavily generated release note without a voice sample. Preserve limits and exclusions without adding personal reactions or invented benefits.
+7. Audit the structure of a brief that promises a comparison and never completes it. Flag the missing beat without writing new evidence.
 
 ## Negative test cases
 
@@ -27,4 +28,4 @@ Peter uses it during the middle 50% of his writing process to improve spelling, 
 
 ## Release notes
 
-Version 1.0.6 uses the new supplied No AI Slop logo, simplifies both starter prompts, and expands the directory description with concrete examples of the patterns it removes. The plugin includes edit and detect modes, voice-preserving instructions, self-checking evals, and no external server or authentication.
+Version 2.0.0 adds a pattern field guide, evidence-first rewrites without a voice sample, scoped file edits, and structure audits. The skill checks the final draft against its source and does not use or claim to pass authorship detectors. It needs no external server or authentication.

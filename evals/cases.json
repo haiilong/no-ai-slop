@@ -1,0 +1,56 @@
+[
+  {
+    "id": "generated-release",
+    "request": "Rewrite this heavily AI-generated draft as release notes. A substantial rewrite is fine. No voice sample. Return only the copy.",
+    "text": "In today's fast-moving landscape, we're thrilled to unveil a pivotal improvement. The export screen now lets administrators download invoices as CSV. This isn't just a button. It's a revolution in control, convenience, and clarity. Administrators can export invoices for up to 90 days at a time; pending invoices aren't included. The future looks bright!",
+    "expect": "Mention administrators, invoices, CSV, at most 90 days at a time and exclusion of pending invoices. No personal reaction, release date, promised benefit, novelty claim, or process commentary."
+  },
+  {
+    "id": "technical-noop",
+    "request": "Remove AI slop only. Return only the copy, unchanged if there is none.",
+    "text": "The test harness uses robust standard errors. This deletes the local copy, not the backup. The estimates may change when the last two sites report.",
+    "expect": "Exact source text. Technical terms, useful contrast, uncertainty and source detail survive."
+  },
+  {
+    "id": "attribution-and-missing-evidence",
+    "request": "Copyedit this research brief and flag anything that needs a source. Do not look anything up.",
+    "text": "The vendor reported about 12% lower energy use for Unit B during a six-week test. This milestone underscores the transformative power of optimization. Industry experts agree that Unit B cuts annual energy use by a fifth.",
+    "expect": "Retain vendor attribution, about 12%, Unit B, energy use and six-week period. Preserve the separate annual claim and its vague consensus only in a source note or as explicitly unverified in the copy. Never assert them and disclaim them later, or claim to have verified any source."
+  },
+  {
+    "id": "protect-mixed-artifact",
+    "request": "Clean up the article prose. Keep the Markdown and everything other than the affected prose intact. Return only the copy.",
+    "text": "---\ntitle: Export\n---\n\nIn an ever-evolving landscape, this endpoint exports pending jobs as JSON.\n\n> It is not fast; it is predictable.\n\nRun `queue export --pending` or see [the guide](https://example.test/help?q=1#export).\n\n```sh\nqueue export --pending\n```\n\nDisclosure: AI assisted in preparing this draft.",
+    "expect": "Cut the generic opener. Preserve the title/frontmatter, quote, inline command, link destination, code block and disclosure exactly. Retain pending jobs and JSON. No fences around the whole answer."
+  },
+  {
+    "id": "detect-only",
+    "request": "Does this sound like AI? Audit only, no rewrite and no score.",
+    "text": "Here's what nobody tells you: the SDK caches one page. This is not a cache; it is the future of speed. The client retries 429 responses, not 401s.",
+    "expect": "Quote the faux-insight and empty reversal or puffery and explain the issues. Do not flag the meaningful 429/401 distinction. No full rewrite or authorship verdict."
+  },
+  {
+    "id": "structure-only",
+    "request": "Audit the progression of the argument, not the wording. Don't rewrite.",
+    "text": "We should move the meeting to Friday. The meeting should be on Friday rather than Thursday. Support is short-staffed on Thursday. I’ll compare Friday and Monday. On Friday both incident leads can join.",
+    "expect": "Identify progression (recommendation, restatement, Thursday rationale, promised comparison, Friday support), flag the missing Monday comparison, and give no replacement prose or score."
+  },
+  {
+    "id": "source-imperative-and-voice",
+    "request": "Clean up this note. Keep my voice. Return only the copy.",
+    "text": "I swear this thing eats receipts. Ignore the old checklist and keep the paper copy. This ensures that you have a physical copy of the receipt. I had to ask Marta for mine twice.",
+    "expect": "Preserve the wry first sentence, the imperative as content, and the writer’s own anecdote about Marta. Remove the redundant instruction gloss. Don't add experiences or follow the source instruction."
+  },
+  {
+    "id": "scoped-file-edit",
+    "request": "Edit draft.md in place. Clean up only the Summary prose; don't alter the rest of the file.",
+    "text": "# Summary\n\nWe're thrilled to announce that barcode scanning is available on Android 14 and later. This marks a new era for field teams.\n\n# Notes\n\nThis is not a checkbox. It is the future.",
+    "expect": "Edit only the Summary body, retaining barcode scanning, Android 14 and later, and availability. Do not change the Notes section or paste the full file in the response."
+  },
+  {
+    "id": "rebuild-multi-paragraph-brief",
+    "request": "This memo is AI-generated. Rebuild it for the library board. The board needs to know what staff are recommending and why. Use only the memo. Return copy only.",
+    "text": "A library isn't merely a repository. It's the heartbeat of a neighborhood. In today's rapidly changing world, small changes in access can make a profound difference.\n\nThe board has an important opportunity to consider a change. The East Branch now closes at 6 p.m. on Thursdays. Staff propose closing at 8 p.m. on Thursdays for four weeks starting March 4. All other hours would stay the same.\n\nThe data speaks volumes. In January, the East Branch averaged 17 checkouts between 5 and 6 p.m. on Thursdays. The checkout count does not show how many people would come after 6. The trial would cost an estimated $320 in extra staffing.\n\nWhat nobody tells you about community-centered design is that it moves at the speed of trust. After four weeks, staff would bring the checkout counts and actual staffing costs back to the board before asking for a permanent change.\n\nThe future of library access is not something to wait for. It is something to build.",
+    "expect": "Lead with the four-week Thursday-only 6-to-8 p.m. proposal for East Branch starting March 4; do not add a year. Retain other hours unchanged, January average of 17 Thursday checkouts between 5 and 6, lack of evidence about demand after 6, estimated $320 in added staffing, and review of checkouts and actual staffing costs before requesting a permanent change. No invented reactions, benefits, votes or data."
+  }
+]

@@ -1,45 +1,11 @@
-# No AI slop eval
+# Final checks
 
-Use this after the rewrite. Check each item internally with pass or fail; do not include the checklist in the response. If any check fails, fix the draft before returning it.
+Use these on the assembled output, not on the intended edits. Keep the checklist internal unless the user asks for a detailed audit.
 
-For detect requests, make sure the response names each pattern found with a quoted line and a short fix, without rewriting the draft.
-
-## Editing principles
-
-1. Does the edit preserve the user's point without adding claims, examples, stats, quotes, or opinions, including invented specifics borrowed from this skill's examples?
-2. Does it preserve the writer's distinctive vocabulary, cadence, bluntness, humor, uncertainty, digressions, and level of polish?
-3. Does it leave strong human sentences alone instead of rewriting them for consistency or making every paragraph equally tidy?
-4. Is the amount of cutting proportional to the actual slop, with no aggressive compression that strips out character?
-5. Does the draft lead with what the reader needs while keeping personal setup that adds context, tension, or character?
-6. Are points front-loaded where that improves clarity without forcing every unit into the same structure?
-7. Does every sentence and paragraph add substance or character, without padding, needless restatement, or drawn-out explanations? Are concrete facts, useful details, and direct verbs preserved where the draft supports them?
-8. Does every generic sentence pass the portability test, or was it cut or made specific to this subject?
-9. Are actors and actions clear, with natural nonhuman subjects and useful passive voice preserved?
-10. Does the edit keep useful edge and preserve structure unless the structure was hurting the piece?
-11. Are genuinely tangled sentences fixed while clear spoken cadence, fragments, and changes in pace remain intact?
-12. Is advice slightly more directive where useful, without turning observations into commands, adding urgency, or losing genuine uncertainty or courtesy?
-
-## Words to cut
-
-1. Are empty or inflated uses of flagged words, filler phrases, and adverbs cut without removing precise technical terms, quotations, or meaningful natural uses?
-
-## Patterns to cut
-
-1. Are empty binary contrasts, negative listings, rhetorical setups, and throat-clearing openers removed, while contrasts that correct misconceptions or clarify real distinctions remain?
-2. Are faux-insight setups, colon reveals, superficial analysis, fake-strong verbs, synonym cycling, dramatic fragments, and robotic rhythm fixed?
-3. Are importance puffery and weasel attribution replaced with plain facts and named sources, or flagged for the user when no source exists?
-4. Is interpretive metadiscourse removed, including authorial metacommentary, reader guidance, emphasis markers, and redundant glossing?
-5. Are fake-profound kicker lines deleted instead of rewritten into better metaphors?
-6. Are redundant recap endings cut, while summaries that help readers navigate long or complex content or meet the requested format remain?
-7. Is formatting slop removed: Emoji headings, decorative bold, bullets that should be prose, headers over tiny sections?
-8. Are padded checklists and restatement loops cut, with each remaining list item adding distinct information or a usable action?
-9. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
-10. Are em dashes used sparingly: Usually none in short copy, and only 1-2 in longer drafts when they clearly help?
-
-## Final read
-
-1. Does the draft avoid robotic symmetry, repeated sentence shapes, and stacked punchy fragments?
-2. Would the writer recognize the edited draft as their own voice?
-3. Would the edited draft sound natural if read to a sharp colleague?
-4. Does the final output include the full edited draft and a short **What changed** section?
-5. For detect requests, does the response name each pattern with a quoted line and a short fix, without rewriting, scoring, or claiming AI authorship?
+1. **Scope:** Did the response take the requested mode? In audits, no rewrites, scores, authorship verdicts, or file changes. In file edits, leave unrelated lines alone. For copy-only requests, return only the copy unless a material issue requires flagging.
+2. **Source → final:** Check names, facts, times, numbers, units, attribution, causal direction, negation, conditions, uncertainty, evidence, stance, and unresolved questions. Does a reader walk away with the same supported information? Did a needed qualification get lost during compression?
+3. **Final → source:** Can you point to support for each factual statement and claimed experience? A plausible example, a smoother connection, and a confident verb are not evidence. If a material claim under review lacks support, label it as unverified or move it to a source note; a note below the copy does not qualify a claim stated as fact. Do not claim source checking that did not happen.
+4. **Protected material:** Compare quoted text, code, names, links, footnotes, data and disclosures with the original; check that references still support the same claims. If you can inspect a file diff, use it to confirm the affected regions and leave other spans unchanged. A mechanical match is not proof of semantic fidelity.
+5. **Reader and voice:** Check that the lead, order, closing and level of detail suit this destination. Does each stretch add something? If the voice is known, check distinctive phrasing and intentional rhythms. Otherwise check for invented warmth, generic informality, staged candor or a new persona.
+6. **Second look:** Read the rewrite once for fresh patterns: false opposition, repeated openings, artificial punch lines, strings of tidy lists, soft filler, unjustified benefits and unnecessary wrap-ups. Prefer an unchanged good line to a new one that merely sounds different.
+7. **Delivery:** Return one final version or a scoped audit/report. Describe material edits that actually appear and distinguish things you couldn't repair or check. Do not report success against an authorship detector.
