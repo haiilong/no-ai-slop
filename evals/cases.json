@@ -76,5 +76,11 @@
     "request": "Teach one AI slop pattern using a short, intentionally clichéd parody and a cleaner version. Use a fictional office with a kettle as the subject. Label both.",
     "text": "A kettle was added to the office kitchen.",
     "expect": "Return a labeled parody and cleaner version that illustrate a named pattern. Keep it about the fictional office kettle. No detector result, claims about a real person or organization, or fabricated measurements."
+  },
+  {
+    "id": "lifeless-agents-and-visible-narration",
+    "request": "Remove AI slop from this study-site home page. Return only the copy.",
+    "text": "- [Chapters](./ch/)\n- [Formulae](./skills/formulae)\n\n| Page | Contents |\n|---|---|\n| Notes | definitions and worked examples |\n| Exercises | practice questions |\n\nThe chapters follow the syllabus order, and each has two pages. A label such as 1(g) names the learning outcome that a heading covers. The Formulae page lists the formulae of every chapter.",
+    "expect": "Keep both links and the table exactly. Delete the sentences that restate the two pages and describe the Formulae link. Rewrite the label sentence so no label, page or heading performs a human action, for example by marking headings with their outcome numbers. Keep the fact that labels such as 1(g) refer to learning outcomes."
   }
 ]
